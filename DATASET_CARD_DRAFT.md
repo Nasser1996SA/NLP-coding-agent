@@ -1,0 +1,2 @@
+# Dataset card (draft)
+Training source: https://huggingface.co/datasets/google-research-datasets/mbpp (sanitized train split). Additional benchmark: https://huggingface.co/datasets/openai/openai_humaneval. Verify and record upstream licenses before redistribution. Golden draft: generated arithmetic/comparison task families; requires independent human review, diversification and overlap checks. Record final split counts, reviewers and pre-training commit hash.

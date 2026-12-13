@@ -1,0 +1,13 @@
+.venv/
+adapter/
+checkpoints/
+__pycache__/
+
+.venv/
+__pycache__/
+.DS_Store
+
+/data/golden_draft.json
+/adapter/
+/checkpoints/
+.env

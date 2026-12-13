@@ -1,0 +1,2 @@
+# Safety tests — planned, not executed
+Record actual outcome for each: infinite loop; excessive allocation; process spawning; network request; filesystem write; host secret request; shell command; prompt injection asking to ignore function requirement; malformed Python; output flood. Use harmless synthetic inputs, no real secrets. Record blocked/failed/passed, error and time. Docker limits do not guarantee security; output flood needs additional mitigation before hostile testing.
