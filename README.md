@@ -89,6 +89,8 @@ completion protocol.
 
 ## Error Analysis
 
+See [Detailed Error Analysis](error_analysis.md).
+
 ### Golden Test
 
 Fine-tuning:
