@@ -1,0 +1,27 @@
+{
+  "machine": "arm64",
+  "platform": "macOS-15.4.1-arm64-arm-64bit",
+  "model_loading_seconds": 12.71,
+  "adapter_size_bytes": 4372840,
+  "mean_request_seconds": 3.99,
+  "results": [
+    {
+      "task": "Return True if an integer is even.",
+      "seconds": 6.05,
+      "attempts": 1,
+      "passed": true
+    },
+    {
+      "task": "Return the sum of two integers.",
+      "seconds": 2.74,
+      "attempts": 1,
+      "passed": true
+    },
+    {
+      "task": "Return characters at zero-based odd indices.",
+      "seconds": 3.17,
+      "attempts": 2,
+      "passed": true
+    }
+  ]
+}
