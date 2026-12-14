@@ -1,0 +1,1232 @@
+[
+  {
+    "id": "G001",
+    "passed": false,
+    "history": [
+      {
+        "code": "def parking_blocks(minutes):\n    return minutes // 15",
+        "passed": false,
+        "error": "Traceback (most recent call last):\n  File \"<stdin>\", line 4, in <module>\nAssertionError\n"
+      },
+      {
+        "code": "def parking_blocks(minutes):\n    return minutes // 15 if minutes >= 0 else 0",
+        "passed": false,
+        "error": "Traceback (most recent call last):\n  File \"<stdin>\", line 4, in <module>\nAssertionError\n"
+      },
+      {
+        "code": "def parking_blocks(minutes):\n    return minutes // 15 if minutes >= 0 else 0",
+        "passed": false,
+        "error": "Traceback (most recent call last):\n  File \"<stdin>\", line 4, in <module>\nAssertionError\n"
+      }
+    ]
+  },
+  {
+    "id": "G002",
+    "passed": true,
+    "history": [
+      {
+        "code": "def weekly_remainder(days):\n    return days % 7",
+        "passed": true,
+        "error": ""
+      }
+    ]
+  },
+  {
+    "id": "G003",
+    "passed": true,
+    "history": [
+      {
+        "code": "def square_gap(x):\n    return (x + 1) ** 2 - x ** 2",
+        "passed": true,
+        "error": ""
+      }
+    ]
+  },
+  {
+    "id": "G004",
+    "passed": true,
+    "history": [
+      {
+        "code": "def signed_cube(x):\n    return x**3",
+        "passed": true,
+        "error": ""
+      }
+    ]
+  },
+  {
+    "id": "G005",
+    "passed": true,
+    "history": [
+      {
+        "code": "def distance_from_ten(x):\n    return abs(10 - x)",
+        "passed": true,
+        "error": ""
+      }
+    ]
+  },
+  {
+    "id": "G006",
+    "passed": true,
+    "history": [
+      {
+        "code": "def clamp_score(score):\n    return max(0, min(100, score))",
+        "passed": true,
+        "error": ""
+      }
+    ]
+  },
+  {
+    "id": "G007",
+    "passed": true,
+    "history": [
+      {
+        "code": "def round_down_five(n):\n    return n - (n % 5)",
+        "passed": true,
+        "error": ""
+      }
+    ]
+  },
+  {
+    "id": "G008",
+    "passed": true,
+    "history": [
+      {
+        "code": "def digit_units(n):\n    return abs(n) % 10",
+        "passed": true,
+        "error": ""
+      }
+    ]
+  },
+  {
+    "id": "G009",
+    "passed": true,
+    "history": [
+      {
+        "code": "def is_weekend_index(x):\n    return x == 5 or x == 6",
+        "passed": true,
+        "error": ""
+      }
+    ]
+  },
+  {
+    "id": "G010",
+    "passed": false,
+    "history": [
+      {
+        "code": "def sign_label(x):\n    return -1 if x < 0 else (0 if x == 0 else 1)",
+        "passed": false,
+        "error": "Traceback (most recent call last):\n  File \"<stdin>\", line 3, in <module>\nAssertionError\n"
+      },
+      {
+        "code": "def sign_label(x):\n    return -1 if x < 0 else (1 if x > 0 else 0)",
+        "passed": false,
+        "error": "Traceback (most recent call last):\n  File \"<stdin>\", line 3, in <module>\nAssertionError\n"
+      },
+      {
+        "code": "def sign_label(x):\n    return -1 if x < 0 else 1 if x > 0 else 0",
+        "passed": false,
+        "error": "Traceback (most recent call last):\n  File \"<stdin>\", line 3, in <module>\nAssertionError\n"
+      }
+    ]
+  },
+  {
+    "id": "G011",
+    "passed": true,
+    "history": [
+      {
+        "code": "def outer_trim(s):\n    return s.strip()",
+        "passed": true,
+        "error": ""
+      }
+    ]
+  },
+  {
+    "id": "G012",
+    "passed": true,
+    "history": [
+      {
+        "code": "def space_to_dash(s):\n    return s.replace(' ', '-')",
+        "passed": true,
+        "error": ""
+      }
+    ]
+  },
+  {
+    "id": "G013",
+    "passed": true,
+    "history": [
+      {
+        "code": "def first_last(s):\n    if len(s) == 0:\n        return ''\n    elif len(s) == 1:\n        return s * 2\n    else:\n        return s[0] + s[-1]",
+        "passed": true,
+        "error": ""
+      }
+    ]
+  },
+  {
+    "id": "G014",
+    "passed": true,
+    "history": [
+      {
+        "code": "def odd_chars(s):\n    return s[::2]",
+        "passed": false,
+        "error": "Traceback (most recent call last):\n  File \"<stdin>\", line 4, in <module>\nAssertionError\n"
+      },
+      {
+        "code": "def odd_chars(s):\n    return s[1::2]",
+        "passed": true,
+        "error": ""
+      }
+    ]
+  },
+  {
+    "id": "G015",
+    "passed": true,
+    "history": [
+      {
+        "code": "def count_ascii_a(s):\n    return s.count('a')",
+        "passed": true,
+        "error": ""
+      }
+    ]
+  },
+  {
+    "id": "G016",
+    "passed": true,
+    "history": [
+      {
+        "code": "def upper_count(s):\n    return sum(1 for c in s if c.isupper())",
+        "passed": true,
+        "error": ""
+      }
+    ]
+  },
+  {
+    "id": "G017",
+    "passed": true,
+    "history": [
+      {
+        "code": "def reverse_words(s):\n    return ' '.join(reversed(s.split()))",
+        "passed": true,
+        "error": ""
+      }
+    ]
+  },
+  {
+    "id": "G018",
+    "passed": true,
+    "history": [
+      {
+        "code": "def strip_bang(text):\n    return text.replace('!', '')",
+        "passed": true,
+        "error": ""
+      }
+    ]
+  },
+  {
+    "id": "G019",
+    "passed": true,
+    "history": [
+      {
+        "code": "def double_chars(s):\n    return ''.join(c*2 for c in s)",
+        "passed": true,
+        "error": ""
+      }
+    ]
+  },
+  {
+    "id": "G020",
+    "passed": true,
+    "history": [
+      {
+        "code": "def wrap_brackets(s):\n    return '[' + s + ']'",
+        "passed": true,
+        "error": ""
+      }
+    ]
+  },
+  {
+    "id": "G021",
+    "passed": true,
+    "history": [
+      {
+        "code": "def last_three(s):\n    return s[-3:] if len(s) > 2 else s",
+        "passed": true,
+        "error": ""
+      }
+    ]
+  },
+  {
+    "id": "G022",
+    "passed": true,
+    "history": [
+      {
+        "code": "def has_internal_space(s):\n    return ' ' in s.strip()",
+        "passed": true,
+        "error": ""
+      }
+    ]
+  },
+  {
+    "id": "G023",
+    "passed": true,
+    "history": [
+      {
+        "code": "def case_swap(s):\n    return s.swapcase()",
+        "passed": true,
+        "error": ""
+      }
+    ]
+  },
+  {
+    "id": "G024",
+    "passed": true,
+    "history": [
+      {
+        "code": "def unique_chars_order(s):\n    return ''.join(sorted(set(s)))",
+        "passed": false,
+        "error": "Traceback (most recent call last):\n  File \"<stdin>\", line 4, in <module>\nAssertionError\n"
+      },
+      {
+        "code": "def unique_chars_order(s):\n    seen = set()\n    result = []\n    for char in s:\n        if char not in seen:\n            seen.add(char)\n            result.append(char)\n    return ''.join(result)",
+        "passed": true,
+        "error": ""
+      }
+    ]
+  },
+  {
+    "id": "G025",
+    "passed": true,
+    "history": [
+      {
+        "code": "def word_lengths(s):\n    return [len(word) for word in s.split()]",
+        "passed": true,
+        "error": ""
+      }
+    ]
+  },
+  {
+    "id": "G026",
+    "passed": true,
+    "history": [
+      {
+        "code": "def ascii_letters_only(s):\n    return ''.join(c for c in s if c.isalpha())",
+        "passed": true,
+        "error": ""
+      }
+    ]
+  },
+  {
+    "id": "G027",
+    "passed": true,
+    "history": [
+      {
+        "code": "def middle_slice(s):\n    if len(s) < 2:\n        return ''\n    else:\n        return s[1:-1]",
+        "passed": true,
+        "error": ""
+      }
+    ]
+  },
+  {
+    "id": "G028",
+    "passed": true,
+    "history": [
+      {
+        "code": "def count_nonspace(s):\n    return sum(1 for c in s if c.strip())",
+        "passed": true,
+        "error": ""
+      }
+    ]
+  },
+  {
+    "id": "G029",
+    "passed": true,
+    "history": [
+      {
+        "code": "def ends_same(s):\n    return s[0] == s[-1]",
+        "passed": false,
+        "error": "Traceback (most recent call last):\n  File \"<stdin>\", line 3, in <module>\n  File \"<stdin>\", line 2, in ends_same\nIndexError: string index out of range\n"
+      },
+      {
+        "code": "def ends_same(s):\n    return len(s) > 0 and s[0] == s[-1]",
+        "passed": true,
+        "error": ""
+      }
+    ]
+  },
+  {
+    "id": "G030",
+    "passed": false,
+    "history": [
+      {
+        "code": "def underscore_words(words):\n    return '_'.join(words)",
+        "passed": false,
+        "error": "Traceback (most recent call last):\n  File \"<stdin>\", line 4, in <module>\nAssertionError\n"
+      },
+      {
+        "code": "def underscore_words(words):\n    return '_'.join(words)",
+        "passed": false,
+        "error": "Traceback (most recent call last):\n  File \"<stdin>\", line 4, in <module>\nAssertionError\n"
+      },
+      {
+        "code": "def underscore_words(words):\n    return '_'.join(words)",
+        "passed": false,
+        "error": "Traceback (most recent call last):\n  File \"<stdin>\", line 4, in <module>\nAssertionError\n"
+      }
+    ]
+  },
+  {
+    "id": "G031",
+    "passed": true,
+    "history": [
+      {
+        "code": "def positive_sum(lst):\n    return sum(x for x in lst if x > 0)",
+        "passed": true,
+        "error": ""
+      }
+    ]
+  },
+  {
+    "id": "G032",
+    "passed": true,
+    "history": [
+      {
+        "code": "def negative_count(lst):\n    return len([x for x in lst if x < 0])",
+        "passed": true,
+        "error": ""
+      }
+    ]
+  },
+  {
+    "id": "G033",
+    "passed": true,
+    "history": [
+      {
+        "code": "def zero_positions(arr):\n    return [i for i in range(len(arr)) if arr[i] == 0]",
+        "passed": true,
+        "error": ""
+      }
+    ]
+  },
+  {
+    "id": "G034",
+    "passed": true,
+    "history": [
+      {
+        "code": "def even_positions(lst):\n    return lst[::2]",
+        "passed": true,
+        "error": ""
+      }
+    ]
+  },
+  {
+    "id": "G035",
+    "passed": true,
+    "history": [
+      {
+        "code": "def adjacent_deltas(lst):\n    return [lst[i+1] - lst[i] for i in range(len(lst)-1)]",
+        "passed": true,
+        "error": ""
+      }
+    ]
+  },
+  {
+    "id": "G036",
+    "passed": true,
+    "history": [
+      {
+        "code": "def running_totals(lst):\n    return [sum(lst[:i+1]) for i in range(len(lst))]",
+        "passed": true,
+        "error": ""
+      }
+    ]
+  },
+  {
+    "id": "G037",
+    "passed": true,
+    "history": [
+      {
+        "code": "def rotate_one(lst):\n    if not lst:\n        return []\n    return [lst[0]] + lst[1:]",
+        "passed": false,
+        "error": "Traceback (most recent call last):\n  File \"<stdin>\", line 7, in <module>\nAssertionError\n"
+      },
+      {
+        "code": "def rotate_one(lst):\n    if not lst:\n        return []\n    return lst[1:] + [lst[0]]",
+        "passed": true,
+        "error": ""
+      }
+    ]
+  },
+  {
+    "id": "G038",
+    "passed": true,
+    "history": [
+      {
+        "code": "def reverse_pairs(arr):\n    for i in range(0,len(arr)-1,2):\n        arr[i],arr[i+1] = arr[i+1],arr[i]\n    return arr",
+        "passed": true,
+        "error": ""
+      }
+    ]
+  },
+  {
+    "id": "G039",
+    "passed": true,
+    "history": [
+      {
+        "code": "def dedup_sorted(nums):\n    return sorted(set(nums))",
+        "passed": true,
+        "error": ""
+      }
+    ]
+  },
+  {
+    "id": "G040",
+    "passed": true,
+    "history": [
+      {
+        "code": "def descending_values(nums):\n    return sorted(nums, reverse=True)",
+        "passed": true,
+        "error": ""
+      }
+    ]
+  },
+  {
+    "id": "G041",
+    "passed": true,
+    "history": [
+      {
+        "code": "def absolute_values(nums):\n    return [abs(num) for num in nums]",
+        "passed": true,
+        "error": ""
+      }
+    ]
+  },
+  {
+    "id": "G042",
+    "passed": true,
+    "history": [
+      {
+        "code": "def square_negatives(lst):\n    return [x**2 if x < 0 else x for x in lst]",
+        "passed": true,
+        "error": ""
+      }
+    ]
+  },
+  {
+    "id": "G043",
+    "passed": true,
+    "history": [
+      {
+        "code": "def range_width(nums):\n    return max(nums) - min(nums) if nums else 0",
+        "passed": true,
+        "error": ""
+      }
+    ]
+  },
+  {
+    "id": "G044",
+    "passed": true,
+    "history": [
+      {
+        "code": "def first_min_index(lst):\n    return lst.index(min(lst)) if lst else -1",
+        "passed": true,
+        "error": ""
+      }
+    ]
+  },
+  {
+    "id": "G045",
+    "passed": true,
+    "history": [
+      {
+        "code": "def last_max_index(lst):\n    return lst.index(max(lst)) if lst else -1",
+        "passed": false,
+        "error": "Traceback (most recent call last):\n  File \"<stdin>\", line 5, in <module>\nAssertionError\n"
+      },
+      {
+        "code": "def last_max_index(lst):\n    if not lst:\n        return -1\n    max_value = max(lst)\n    return lst[::-1].index(max_value)",
+        "passed": false,
+        "error": "Traceback (most recent call last):\n  File \"<stdin>\", line 8, in <module>\nAssertionError\n"
+      },
+      {
+        "code": "def last_max_index(lst):\n    if not lst:\n        return -1\n    max_value = max(lst)\n    return len(lst) - lst[::-1].index(max_value) - 1",
+        "passed": true,
+        "error": ""
+      }
+    ]
+  },
+  {
+    "id": "G046",
+    "passed": true,
+    "history": [
+      {
+        "code": "def all_nonnegative(lst):\n    return all(x >= 0 for x in lst)",
+        "passed": true,
+        "error": ""
+      }
+    ]
+  },
+  {
+    "id": "G047",
+    "passed": true,
+    "history": [
+      {
+        "code": "def strictly_rising(nums):\n    return all(x < y for x, y in zip(nums, nums[1:]))",
+        "passed": true,
+        "error": ""
+      }
+    ]
+  },
+  {
+    "id": "G048",
+    "passed": true,
+    "history": [
+      {
+        "code": "def repeat_count(lst):\n    return len(lst) - len(set(lst))",
+        "passed": true,
+        "error": ""
+      }
+    ]
+  },
+  {
+    "id": "G049",
+    "passed": true,
+    "history": [
+      {
+        "code": "def frequency_map(nums):\n    return {num: nums.count(num) for num in set(nums)}",
+        "passed": true,
+        "error": ""
+      }
+    ]
+  },
+  {
+    "id": "G050",
+    "passed": true,
+    "history": [
+      {
+        "code": "def split_sign(nums):\n    return ([x for x in nums if x < 0], [x for x in nums if x >= 0])",
+        "passed": true,
+        "error": ""
+      }
+    ]
+  },
+  {
+    "id": "G051",
+    "passed": true,
+    "history": [
+      {
+        "code": "def drop_ends(lst):\n    return lst[1:-1]",
+        "passed": true,
+        "error": ""
+      }
+    ]
+  },
+  {
+    "id": "G052",
+    "passed": true,
+    "history": [
+      {
+        "code": "def sum_odd_values(numbers):\n    return sum(num for num in numbers if num % 2 != 0)",
+        "passed": true,
+        "error": ""
+      }
+    ]
+  },
+  {
+    "id": "G053",
+    "passed": true,
+    "history": [
+      {
+        "code": "def index_weighted_sum(lst):\n    return sum(i * x for i, x in enumerate(lst))",
+        "passed": true,
+        "error": ""
+      }
+    ]
+  },
+  {
+    "id": "G054",
+    "passed": true,
+    "history": [
+      {
+        "code": "def adjacent_equal_count(lst):\n    return sum(1 for i in range(len(lst)-1) if lst[i] == lst[i+1])",
+        "passed": true,
+        "error": ""
+      }
+    ]
+  },
+  {
+    "id": "G055",
+    "passed": true,
+    "history": [
+      {
+        "code": "def prefix_maxima(arr):\n    return [max(arr[:i+1]) for i in range(len(arr))]",
+        "passed": true,
+        "error": ""
+      }
+    ]
+  },
+  {
+    "id": "G056",
+    "passed": true,
+    "history": [
+      {
+        "code": "def sorted_keys(d):\n    return sorted(d.keys())",
+        "passed": true,
+        "error": ""
+      }
+    ]
+  },
+  {
+    "id": "G057",
+    "passed": true,
+    "history": [
+      {
+        "code": "def positive_entries(d):\n    return {k:v for k,v in d.items() if v > 0}",
+        "passed": true,
+        "error": ""
+      }
+    ]
+  },
+  {
+    "id": "G058",
+    "passed": true,
+    "history": [
+      {
+        "code": "def sum_values(d):\n    return sum(d.values())",
+        "passed": true,
+        "error": ""
+      }
+    ]
+  },
+  {
+    "id": "G059",
+    "passed": true,
+    "history": [
+      {
+        "code": "def invert_signs(d):\n    return {k: -v for k, v in d.items()}",
+        "passed": true,
+        "error": ""
+      }
+    ]
+  },
+  {
+    "id": "G060",
+    "passed": true,
+    "history": [
+      {
+        "code": "def max_value_keys(d):\n    return sorted([k for k, v in d.items() if v == max(d.values())])",
+        "passed": true,
+        "error": ""
+      }
+    ]
+  },
+  {
+    "id": "G061",
+    "passed": true,
+    "history": [
+      {
+        "code": "def distinct_value_count(dict):\n    return len(set(dict.values()))",
+        "passed": true,
+        "error": ""
+      }
+    ]
+  },
+  {
+    "id": "G062",
+    "passed": true,
+    "history": [
+      {
+        "code": "def zero_keys(d):\n    return sorted([k for k,v in d.items() if v==0])",
+        "passed": true,
+        "error": ""
+      }
+    ]
+  },
+  {
+    "id": "G063",
+    "passed": true,
+    "history": [
+      {
+        "code": "def key_value_pairs(d):\n    return sorted(d.items())",
+        "passed": true,
+        "error": ""
+      }
+    ]
+  },
+  {
+    "id": "G064",
+    "passed": false,
+    "history": [
+      {
+        "code": "def value_histogram(values):\n    return {value: values.count(value) for value in set(values)}",
+        "passed": false,
+        "error": "Traceback (most recent call last):\n  File \"<stdin>\", line 4, in <module>\n  File \"<stdin>\", line 2, in value_histogram\n  File \"<stdin>\", line 2, in <dictcomp>\nAttributeError: 'dict' object has no attribute 'count'\n"
+      },
+      {
+        "code": "def value_histogram(values):\n    return {value: values.count(value) for value in set(values)}",
+        "passed": false,
+        "error": "Traceback (most recent call last):\n  File \"<stdin>\", line 4, in <module>\n  File \"<stdin>\", line 2, in value_histogram\n  File \"<stdin>\", line 2, in <dictcomp>\nAttributeError: 'dict' object has no attribute 'count'\n"
+      },
+      {
+        "code": "def value_histogram(values):\n    return {value: values.count(value) for value in set(values)}",
+        "passed": false,
+        "error": "Traceback (most recent call last):\n  File \"<stdin>\", line 4, in <module>\n  File \"<stdin>\", line 2, in value_histogram\n  File \"<stdin>\", line 2, in <dictcomp>\nAttributeError: 'dict' object has no attribute 'count'\n"
+      }
+    ]
+  },
+  {
+    "id": "G065",
+    "passed": false,
+    "history": [
+      {
+        "code": "def all_values_equal(lst):\n    return len(set(lst)) == 1 if lst else True",
+        "passed": false,
+        "error": "Traceback (most recent call last):\n  File \"<stdin>\", line 6, in <module>\nAssertionError\n"
+      },
+      {
+        "code": "def all_values_equal(lst):\n    return len(set(lst)) == 1 or not lst",
+        "passed": false,
+        "error": "Traceback (most recent call last):\n  File \"<stdin>\", line 6, in <module>\nAssertionError\n"
+      },
+      {
+        "code": "def all_values_equal(lst):\n    return len(set(lst)) == 1 or not lst",
+        "passed": false,
+        "error": "Traceback (most recent call last):\n  File \"<stdin>\", line 6, in <module>\nAssertionError\n"
+      }
+    ]
+  },
+  {
+    "id": "G066",
+    "passed": true,
+    "history": [
+      {
+        "code": "def ordered_pair(x, y):\n    return (x, y) if x <= y else (y, x)",
+        "passed": true,
+        "error": ""
+      }
+    ]
+  },
+  {
+    "id": "G067",
+    "passed": true,
+    "history": [
+      {
+        "code": "def absolute_difference(a, b):\n    return abs(a - b)",
+        "passed": true,
+        "error": ""
+      }
+    ]
+  },
+  {
+    "id": "G068",
+    "passed": true,
+    "history": [
+      {
+        "code": "def same_sign_group(a, b):\n    return (a >= 0) == (b >= 0)",
+        "passed": true,
+        "error": ""
+      }
+    ]
+  },
+  {
+    "id": "G069",
+    "passed": true,
+    "history": [
+      {
+        "code": "def manhattan_origin(a, b):\n    return abs(a) + abs(b)",
+        "passed": true,
+        "error": ""
+      }
+    ]
+  },
+  {
+    "id": "G070",
+    "passed": true,
+    "history": [
+      {
+        "code": "def rectangle_perimeter(side1, side2):\n    return 2 * (abs(side1) + abs(side2))",
+        "passed": true,
+        "error": ""
+      }
+    ]
+  },
+  {
+    "id": "G071",
+    "passed": true,
+    "history": [
+      {
+        "code": "def safe_floor_divide(a, b):\n    if b == 0:\n        return None\n    else:\n        return a // b",
+        "passed": true,
+        "error": ""
+      }
+    ]
+  },
+  {
+    "id": "G072",
+    "passed": true,
+    "history": [
+      {
+        "code": "def larger_magnitude(a, b):\n    return max(abs(a), abs(b))",
+        "passed": false,
+        "error": "Traceback (most recent call last):\n  File \"<stdin>\", line 5, in <module>\nAssertionError\n"
+      },
+      {
+        "code": "def larger_magnitude(a, b):\n    if abs(a) > abs(b):\n        return a\n    elif abs(a) == abs(b):\n        return a\n    else:\n        return b",
+        "passed": true,
+        "error": ""
+      }
+    ]
+  },
+  {
+    "id": "G073",
+    "passed": true,
+    "history": [
+      {
+        "code": "def exclusive_zero(x, y):\n    return x == 0 and y != 0 or x != 0 and y == 0",
+        "passed": true,
+        "error": ""
+      }
+    ]
+  },
+  {
+    "id": "G074",
+    "passed": true,
+    "history": [
+      {
+        "code": "def sum_of_squares(a, b):\n    return a**2 + b**2",
+        "passed": true,
+        "error": ""
+      }
+    ]
+  },
+  {
+    "id": "G075",
+    "passed": true,
+    "history": [
+      {
+        "code": "def difference_of_cubes(a, b):\n    return a**3 - b**3",
+        "passed": true,
+        "error": ""
+      }
+    ]
+  },
+  {
+    "id": "G076",
+    "passed": true,
+    "history": [
+      {
+        "code": "def triangular_total(n):\n    return (n * (n + 1)) // 2",
+        "passed": true,
+        "error": ""
+      }
+    ]
+  },
+  {
+    "id": "G077",
+    "passed": true,
+    "history": [
+      {
+        "code": "def even_total(n):\n    return sum(i for i in range(n+1) if i % 2 == 0)",
+        "passed": true,
+        "error": ""
+      }
+    ]
+  },
+  {
+    "id": "G078",
+    "passed": true,
+    "history": [
+      {
+        "code": "[2**i for i in range(n)]",
+        "passed": false,
+        "error": "Traceback (most recent call last):\n  File \"<stdin>\", line 1, in <module>\nNameError: name 'n' is not defined\n"
+      },
+      {
+        "code": "def powers_of_two(n): \n    return [2**i for i in range(n)]",
+        "passed": true,
+        "error": ""
+      }
+    ]
+  },
+  {
+    "id": "G079",
+    "passed": true,
+    "history": [
+      {
+        "code": "def countdown(n):\n    return list(range(n, -1, -1))",
+        "passed": true,
+        "error": ""
+      }
+    ]
+  },
+  {
+    "id": "G080",
+    "passed": true,
+    "history": [
+      {
+        "code": "def multiples_three(n):\n    return [i for i in range(1, n+1) if i % 3 == 0]",
+        "passed": true,
+        "error": ""
+      }
+    ]
+  },
+  {
+    "id": "G081",
+    "passed": false,
+    "history": [
+      {
+        "code": "def factor_count(n):\n    if n == 0:\n        return 0\n    count = 1\n    i = 2\n    while i * i <= n:\n        if n % i == 0:\n            count += 1\n            if i != n // i:\n                count += 1\n        i += 1\n    return count",
+        "passed": false,
+        "error": "Traceback (most recent call last):\n  File \"<stdin>\", line 15, in <module>\nAssertionError\n"
+      },
+      {
+        "code": "def factor_count(n):\n    if n == 0:\n        return 0\n    count = 1\n    i = 2\n    while i * i <= n:\n        if n % i == 0:\n            count += 1\n            if i != n // i:\n                count += 1\n        i += 1\n    return count",
+        "passed": false,
+        "error": "Traceback (most recent call last):\n  File \"<stdin>\", line 15, in <module>\nAssertionError\n"
+      },
+      {
+        "code": "def factor_count(n):\n    if n == 0:\n        return 0\n    count = 1\n    i = 2\n    while i * i <= n:\n        if n % i == 0:\n            count += 1\n            if i != n // i:\n                count += 1\n        i += 1\n    return count",
+        "passed": false,
+        "error": "Traceback (most recent call last):\n  File \"<stdin>\", line 15, in <module>\nAssertionError\n"
+      }
+    ]
+  },
+  {
+    "id": "G082",
+    "passed": true,
+    "history": [
+      {
+        "code": "def binary_width(n):\n    return bin(n).count('1') + (n == 0)",
+        "passed": false,
+        "error": "Traceback (most recent call last):\n  File \"<stdin>\", line 5, in <module>\nAssertionError\n"
+      },
+      {
+        "code": "def binary_width(n):\n    if n == 0:\n        return 1\n    else:\n        return len(bin(n)[2:])",
+        "passed": true,
+        "error": ""
+      }
+    ]
+  },
+  {
+    "id": "G083",
+    "passed": true,
+    "history": [
+      {
+        "code": "def decimal_digit_sum(n):\n    return sum(int(digit) for digit in str(n))",
+        "passed": true,
+        "error": ""
+      }
+    ]
+  },
+  {
+    "id": "G084",
+    "passed": true,
+    "history": [
+      {
+        "code": "def decimal_digit_product(n):\n    return reduce(lambda x,y:x*y,[int(i) for i in str(n)])",
+        "passed": false,
+        "error": "Traceback (most recent call last):\n  File \"<stdin>\", line 3, in <module>\n  File \"<stdin>\", line 2, in decimal_digit_product\nNameError: name 'reduce' is not defined\n"
+      },
+      {
+        "code": "from functools import reduce\n\ndef decimal_digit_product(n):\n    return reduce(lambda x,y:x*y,[int(i) for i in str(n)])",
+        "passed": true,
+        "error": ""
+      }
+    ]
+  },
+  {
+    "id": "G085",
+    "passed": true,
+    "history": [
+      {
+        "code": "def is_power_two(n):\n    return n > 0 and (n & (n - 1)) == 0",
+        "passed": true,
+        "error": ""
+      }
+    ]
+  },
+  {
+    "id": "G086",
+    "passed": true,
+    "history": [
+      {
+        "code": "def square_sequence(n):\n    return [i**2 for i in range(n)]",
+        "passed": true,
+        "error": ""
+      }
+    ]
+  },
+  {
+    "id": "G087",
+    "passed": true,
+    "history": [
+      {
+        "code": "def alternating_total(n):\n    return sum(i if i % 2 == 1 else -i for i in range(1, n + 1))",
+        "passed": true,
+        "error": ""
+      }
+    ]
+  },
+  {
+    "id": "G088",
+    "passed": false,
+    "history": [
+      {
+        "code": "def decimal_reverse(n):\n    return int(str(n)[::-1].lstrip('0'))",
+        "passed": false,
+        "error": "Traceback (most recent call last):\n  File \"<stdin>\", line 3, in <module>\n  File \"<stdin>\", line 2, in decimal_reverse\nValueError: invalid literal for int() with base 10: ''\n"
+      },
+      {
+        "code": "def decimal_reverse(n):\n    return int(str(n)[::-1].rstrip('0'))",
+        "passed": false,
+        "error": "Traceback (most recent call last):\n  File \"<stdin>\", line 3, in <module>\n  File \"<stdin>\", line 2, in decimal_reverse\nValueError: invalid literal for int() with base 10: ''\n"
+      },
+      {
+        "code": "def decimal_reverse(n):\n    if n == 0:\n        return '0'\n    else:\n        return str(int(str(n)[::-1])).lstrip('0')",
+        "passed": false,
+        "error": "Traceback (most recent call last):\n  File \"<stdin>\", line 6, in <module>\nAssertionError\n"
+      }
+    ]
+  },
+  {
+    "id": "G089",
+    "passed": true,
+    "history": [
+      {
+        "code": "def next_multiple_seven(n):\n    return (n + 6) // 7 * 7",
+        "passed": true,
+        "error": ""
+      }
+    ]
+  },
+  {
+    "id": "G090",
+    "passed": true,
+    "history": [
+      {
+        "code": "def hour_minute_pair(total_minutes):\n    hours = total_minutes // 60\n    remaining_minutes = total_minutes % 60\n    return hours, remaining_minutes",
+        "passed": true,
+        "error": ""
+      }
+    ]
+  },
+  {
+    "id": "G091",
+    "passed": true,
+    "history": [
+      {
+        "code": "def intersection_sorted(list1, list2):\n    return sorted(set(list1) & set(list2))",
+        "passed": true,
+        "error": ""
+      }
+    ]
+  },
+  {
+    "id": "G092",
+    "passed": true,
+    "history": [
+      {
+        "code": "def union_sorted(list1, list2):\n    return sorted(set(list1 + list2))",
+        "passed": true,
+        "error": ""
+      }
+    ]
+  },
+  {
+    "id": "G093",
+    "passed": true,
+    "history": [
+      {
+        "code": "def left_only(lst1, lst2):\n    return [x for x in lst1 if x not in lst2]",
+        "passed": true,
+        "error": ""
+      }
+    ]
+  },
+  {
+    "id": "G094",
+    "passed": false,
+    "history": [
+      {
+        "code": "def zip_sums(list1, list2):\n    return [x + y for x, y in zip(list1, list2) if len(list1) > len(list2)]",
+        "passed": false,
+        "error": "Traceback (most recent call last):\n  File \"<stdin>\", line 4, in <module>\nAssertionError\n"
+      },
+      {
+        "code": "def zip_sums(list1, list2):\n    return [x + y for x, y in zip(list1, list2) if len(list1) >= len(list2)]",
+        "passed": false,
+        "error": "Traceback (most recent call last):\n  File \"<stdin>\", line 4, in <module>\nAssertionError\n"
+      },
+      {
+        "code": "def zip_sums(list1, list2):\n    return [x + y for x, y in zip(list1, list2) if len(list1) <= len(list2)]",
+        "passed": false,
+        "error": "Traceback (most recent call last):\n  File \"<stdin>\", line 5, in <module>\nAssertionError\n"
+      }
+    ]
+  },
+  {
+    "id": "G095",
+    "passed": true,
+    "history": [
+      {
+        "code": "def common_prefix_length(list1, list2):\n    return len([i for i in range(min(len(list1), len(list2))) if list1[i] == list2[i]])",
+        "passed": true,
+        "error": ""
+      }
+    ]
+  },
+  {
+    "id": "G096",
+    "passed": true,
+    "history": [
+      {
+        "code": "def concat_reverse_second(lst1, lst2):\n    return lst1 + lst2[::-1]",
+        "passed": true,
+        "error": ""
+      }
+    ]
+  },
+  {
+    "id": "G097",
+    "passed": true,
+    "history": [
+      {
+        "code": "def same_multiset(lst1, lst2):\n    return sorted(lst1) == sorted(lst2)",
+        "passed": true,
+        "error": ""
+      }
+    ]
+  },
+  {
+    "id": "G098",
+    "passed": true,
+    "history": [
+      {
+        "code": "def exclusive_values(list1, list2):\n    return sorted(set(list1) ^ set(list2))",
+        "passed": true,
+        "error": ""
+      }
+    ]
+  },
+  {
+    "id": "G099",
+    "passed": true,
+    "history": [
+      {
+        "code": "def pairwise_max(lst1, lst2):\n    return [max(a, b) for a, b in zip(lst1, lst2)]",
+        "passed": true,
+        "error": ""
+      }
+    ]
+  },
+  {
+    "id": "G100",
+    "passed": true,
+    "history": [
+      {
+        "code": "def prefix_match(list1, list2):\n    return list1 == list2[:len(list1)]",
+        "passed": true,
+        "error": ""
+      }
+    ]
+  }
+]
