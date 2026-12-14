@@ -325,3 +325,7 @@ NLP-coding-agent/
 
 - Python Documentation.
   https://docs.python.org/3.11/
+
+## Streamlit Safety Validation
+
+See [UI Safety Testing Report](safety_ui_report.md) for the ten manually tested adversarial cases and their observed outcomes.
